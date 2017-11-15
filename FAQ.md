@@ -38,7 +38,7 @@
     These would introduce subtle quirks if for instance the user/password was
     used as a `purl` version. 
 
-    Also while host may be important to locate a package it is not required to
+    Also while a host may be important to locate a package it is not required to
     identify it: the exact same package may exist in multiple repositories,
     local, remote or private mirrors. This is still the same package.
 
@@ -46,6 +46,11 @@
     hierarchical nature of the `purl` components and no longer make them nicely
     sortable as plain strings: this a good property when dealing with many
     `purl` in a database or even small lists in a UI.
+
+    To reference an alternative public or private package repository URL beyond
+    the default public repository for a `purl` `type` you can use an extra
+    attribute outside of a `purl` or use the `repository_url` `qualifiers`
+    key/value pair to specify another repository URL.
 
 
 - **Can I use a CPE instead of a `purl`**
