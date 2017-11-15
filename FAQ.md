@@ -70,7 +70,8 @@
     created: they are naturally and directly derived from whatever names a
     package author picked. Also CPEs specifies rather complex version semantics
     and can be hard to parse and build. Overall, they often mesh poorly with the
-    world of software packages.
+    world of software packages and are often rather hard to map to actual
+    common software packages as used in software development.
 
     Yet they are a great additional reference when they exist to relate a
     package to known NVD vulnerabilities (CVE). A valuable side project could
