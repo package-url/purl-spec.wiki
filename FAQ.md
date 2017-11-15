@@ -55,7 +55,7 @@
 
 - **Can I use a CPE instead of a `purl`**
 
-  - **Not really...** CPE https://en.wikipedia.org/wiki/Common_Platform_Enumeration
+  - **Not really... no and yes!** CPE https://en.wikipedia.org/wiki/Common_Platform_Enumeration
     are URIs and fairly close to `purl` concepts but they are rather complex and
     there are subtle differences:
     `cpe:2.3:a:artifex:ghostscript:8_64:*:*:*:*:*:*:*`
