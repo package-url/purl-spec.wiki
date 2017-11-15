@@ -1,11 +1,11 @@
 - **Why creating yet another standard with a `purl`?**
 
   - **You were about to "XKCD" me with a link to https://xkcd.com/927/**: this
-    not entirely correct. There is no such standard URL like a `purl`: only
+    not entirely correct as there is no such URL standard like a `purl`: only
     some attempts to define something similar. Therefore a `purl` is not
     another standard but instead can be the standard. Furthermore, it is a
-    grassroot effort to define conventions to reference and locate packages and
-    builds on, embraces and clarifies existing conventions used by many existing
+    grass-root effort to define conventions to reference and locate packages and
+    builds on, embraces and clarifies existing conventions used by several existing
     tools dealing with many software packages.
 
 
@@ -34,7 +34,7 @@
 - **Can I use the Authority of a URI/URI in a `purl`?**
 
   - **No.** There are several reasons: The rules for parsing user/host/password
-    and ports are complex and more so when you add IDAN, ppunycode and IPv4/v6.
+    and ports are complex and more so when you add IDNA, punycode and IPv4/v6.
     These would introduce subtle quirks if for instance the user/password was
     used as a `purl` version. 
 
@@ -42,15 +42,15 @@
     identify it: the exact same package may exist in multiple repositories,
     local, remote or private mirrors. This is still the same package.
 
-    And the Autority comes before the Path in a URL: this would break the
-    hierachical nature of the `purl` components and no longer make them nicely
+    And the Authority comes before the Path in a URL: this would break the
+    hierarchical nature of the `purl` components and no longer make them nicely
     sortable as plain strings: this a good property when dealing with many
     `purl` in a database or even small lists in a UI.
 
 
 - **Can I use a CPE instead of a `purl`**
 
-  - **Not really** CPE https://en.wikipedia.org/wiki/Common_Platform_Enumeration
+  - **Not really...** CPE https://en.wikipedia.org/wiki/Common_Platform_Enumeration
     are URIs and fairly close to `purl` concepts but they are rather complex and
     there are subtle differences:
     `cpe:2.3:a:artifex:ghostscript:8_64:*:*:*:*:*:*:*`
@@ -74,7 +74,7 @@
 
 - **Why not using the ISO 19770-2 spec for SWID tags instead of a `purl`?**
 
-  - **Avoid this.** This is a proprietary and opaque specification with a
+  - **Avoid this...** This is a proprietary and opaque specification with a
     centrally managed pay-for-play registry (tagvault). Its purpose is primarily
     to help inventory installed proprietary software when managing IT assets by
     assign arbitrary tags to a software binary.
