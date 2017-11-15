@@ -58,8 +58,8 @@
     CPEs started from the world of proprietary software security and require a
     'vendor' attribute before the 'name' attribute, somewhat similar to a purl
     namespace but not exactly. These names are assigned centrally and
-    arbitrarily assigned by NIST and Mitre. For instance, the vendor for zlib is
-    GNU: this does not make any sense.
+    arbitrarily by NIST and Mitre. For instance, the vendor for `zlib` is
+    `GNU`: this does not make any sense.
 
     In contrast, `purl` names are not centrally or arbitrarily assigned or
     created: they are naturally and directly derived from whatever names a
@@ -68,8 +68,8 @@
     world of software packages.
 
     Yet they are a great additional reference when they exist to relate a
-    package to known NVD vulnerabilities. A valuable side project could create
-    mappings of `purl` to known CPEs.
+    package to known NVD vulnerabilities (CVE). A valuable side project could
+    create and maintain mappings of `purl` to known CPEs.
 
 
 - **Why not using the ISO 19770-2 spec for SWID tags instead of a `purl`?**
@@ -77,7 +77,7 @@
   - **Avoid this...** This is a proprietary and opaque specification with a
     centrally managed pay-for-play registry (tagvault). Its purpose is primarily
     to help inventory installed proprietary software when managing IT assets by
-    assign arbitrary tags to a software binary.
+    assigning arbitrary tags to a software binary.
 
     In contrast a `purl` is an open way to identify and locate a software
     package as used in modern software development with no arbitrary central
