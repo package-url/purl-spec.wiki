@@ -42,13 +42,13 @@
     identify it: the exact same package may exist in multiple repositories,
     local, remote or private mirrors. This is still the same package.
 
-    And the Authority comes before the Path in a URL: this would break the
-    hierarchical nature of the `purl` components and no longer make them nicely
-    sortable as plain strings: this a good property when dealing with many
-    `purl` in a database or even small lists in a UI.
+    And the Authority components come before the Path in a URL: this would
+    break the hierarchical nature of the `purl` components and no longer make
+    them nicely sortable as plain strings: this a good property when dealing
+    with many `purl` in a database or even small sorted lists in a UI.
 
     To reference an alternative public or private package repository URL beyond
-    the default public repository for a `purl` `type` you can use an extra
+    the default public repository for a `purl` `type`, you can use an extra
     attribute outside of a `purl` or use the `repository_url` `qualifiers`
     key/value pair to specify another repository URL.
 
