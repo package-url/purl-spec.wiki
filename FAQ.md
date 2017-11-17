@@ -88,3 +88,12 @@
     In contrast a `purl` is an open way to identify and locate a software
     package as used in modern software development with no arbitrary central
     name assignments needed.
+
+- **I tried to use this `pypi:django@1.11.1` in my web browser and it is unable
+  to connect. What's happening?**
+
+  - **Nice try.** Are you using the latest version of Firefox, Chrome or Edge? Just kidding!
+    A `purl` is unlikely to ever be implemented in a web browser: that's not the purpose.
+    `purl` purpose is to reference a software package in a consistent way across platforms
+    when using tools, APIs and databases, not for web browsing... though you are welcome
+    to work on browser extensions to support this. That can be fun! 
