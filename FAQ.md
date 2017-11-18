@@ -31,7 +31,7 @@
     with no version specified.
 
 
-- **Can I use the Authority of a URI/URI in a `purl`?**
+- **Can I use the Authority (i.e. user:pass@host:port) of a URI/URI in a `purl`?**
 
   - **No.** There are several reasons: The rules for parsing user/host/password
     and ports are complex and more so when you add IDNA, punycode and IPv4/v6.
@@ -51,6 +51,17 @@
     the default public repository for a `purl` `type`, you can use an extra
     attribute outside of a `purl` or use the `repository_url` `qualifiers`
     key/value pair to specify another repository URL.
+
+- **All familiar URLs contain `://`. Why is there no such thing a `purl`?**
+
+  - **Actually not all URLs contain a `://`** Consider for instance 
+    `mailto:jane@example.com`. This is a valid URL/URI but does not use a `://`.
+    In fact the URL spec that if you are not using a host or Authority (See the
+    FAQ entry on Authority) you must not use `://` but just a plain colon `:`
+    after a URL scheme (i.e. a `purl` `type`). Yes, `://` looks much nicer!
+    So you can eventually use one, but parser and builder must ignore these
+    entirely and a "canonical", normalized `purl` must be devoid of `://`
+    after is `type` and use only a `:` separator.
 
 
 - **Can I use a CPE instead of a `purl`**
