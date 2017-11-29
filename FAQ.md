@@ -101,8 +101,7 @@
     package as used in modern software development with no arbitrary central
     name assignments needed.
 
-## I tried to use this `pypi:django@1.11.1` in my web browser and it is unable
-   to connect. What's happening?
+## I tried to use this `pypi:django@1.11.1` in my web browser and it is unable to connect. What's happening?
 
   - **Nice try.** Are you sure you are using the latest version of Firefox, Chrome or Edge?
     Just kidding!
