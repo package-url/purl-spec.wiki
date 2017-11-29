@@ -2,8 +2,8 @@
 ## Why creating yet another standard with a `purl`?
 
   - **You were about to "XKCD" me with a link to https://xkcd.com/927/**: this
-    not entirely correct as there is no such URL standard like a `purl`: only
-    some attempts to define something similar. Therefore a `purl` is not
+    not entirely correct as there is no such standard or URL standard like a `purl`:
+    only some attempts to define something similar. Therefore a `purl` is not
     another standard but instead can be the standard. Furthermore, it is a
     grass-root effort to define conventions to reference and locate packages and
     builds on, embraces and clarifies existing conventions used by several existing
