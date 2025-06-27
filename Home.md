@@ -1,1 +1,1 @@
-Welcome to the purl-spec wiki! The main attraction here is the [[FAQ]]
+The content here is for historical reference only.
